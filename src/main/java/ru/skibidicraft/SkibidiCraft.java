@@ -10,6 +10,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.item.equipment.EquipmentAsset;
+import net.minecraft.item.equipment.EquipmentAssetKeys;
 import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -19,7 +20,7 @@ public final class SkibidiCraft implements ModInitializer {
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     public static final RegistryKey<EquipmentAsset> LASER_BACKPACK_ASSET =
-            RegistryKey.of(RegistryKeys.EQUIPMENT_ASSET,
+            RegistryKey.of(EquipmentAssetKeys.REGISTRY_KEY,
                     Identifier.of(MOD_ID, "laser_backpack"));
 
     public static final Item LASER_SWORD = register(

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "skibidicraft",
+  "version": "${version}",
+  "name": "SkibidiCraft",
+  "description": "Набор оружия и предметов по мотивам Skibidi Toilet.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.skibidicraft.SkibidiCraft"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -23,7 +23,7 @@ public final class SkibidiCraftClient implements ClientModInitializer {
 
             boolean wearingBackpack = client.player.getEquippedStack(EquipmentSlot.CHEST)
                     .isOf(SkibidiCraft.LASER_BACKPACK);
-            boolean fDown = InputUtil.isKeyPressed(client.getWindow().getHandle(), GLFW.GLFW_KEY_F);
+            boolean fDown = InputUtil.isKeyPressed(client.getWindow(), GLFW.GLFW_KEY_F);
 
             if (wearingBackpack && fDown && !previousF) {
                 deployed = !deployed;

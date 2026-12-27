@@ -130,7 +130,7 @@ public final class SkibidiCraft implements ModInitializer {
                 DEPLOYED_BACKPACKS.remove(player.getUuid());
                 return;
             }
-            ServerWorld world = player.getServerWorld();
+            ServerWorld world = (ServerWorld) player.getWorld();
             switch (payload.action()) {
                 case 0 -> {
                     if (!DEPLOYED_BACKPACKS.remove(player.getUuid())) {

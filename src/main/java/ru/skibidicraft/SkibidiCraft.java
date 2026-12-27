@@ -1,3 +1,4 @@
+
 package ru.skibidicraft;
 
 import net.fabricmc.api.ModInitializer;
@@ -9,18 +10,30 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 public final class SkibidiCraft implements ModInitializer {
+
     public static final String MOD_ID = "skibidicraft";
-    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+    public static final Logger LOGGER =
+            LoggerFactory.getLogger(MOD_ID);
 
     public static final Item LASER_SWORD = register(
             "laser_sword",
-            new LaserSwordItem(new Item.Settings().maxCount(1).attributeModifiers(
-                    net.minecraft.item.ToolMaterials.DIAMOND.createAttributeModifiers(3.0F, -2.4F)
-            ))
+            new LaserSwordItem(
+                    net.minecraft.item.ToolMaterial.DIAMOND
+                            .applySwordSettings(
+                                    new Item.Settings().maxCount(1),
+                                    3.0F,
+                                    -2.4F
+                            )
+            )
     );
 
     private static Item register(String name, Item item) {
-        return Registry.register(Registries.ITEM, Identifier.of(MOD_ID, name), item);
+        return Registry.register(
+                Registries.ITEM,
+                Identifier.of(MOD_ID, name),
+                item
+        );
     }
 
     @Override

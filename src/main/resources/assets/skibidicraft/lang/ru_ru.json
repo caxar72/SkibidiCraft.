@@ -1,3 +1,5 @@
 {
-  "item.skibidicraft.laser_sword": "Лазерный меч"
+  "item.skibidicraft.laser_sword": "Лазерный меч",
+  "item.skibidicraft.laser_backpack": "Лазерный ранец",
+  "itemGroup.skibidicraft": "SkibidiCraft"
 }
